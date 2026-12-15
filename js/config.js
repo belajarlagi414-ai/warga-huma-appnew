@@ -1,9 +1,4 @@
-/* =====================================================================
-   WargaHub — KONFIGURASI FRONTEND (satu-satunya nilai yang perlu diisi)
-   Tempel URL Web App Apps Script Anda (berakhiran /exec) di bawah ini.
-   Biarkan kosong untuk MODE DEMO (data contoh tersimpan di peramban).
-   Tidak ada rahasia di berkas ini: token & kunci ada di Script Properties.
-   ===================================================================== */
-window.CONFIG = {
-  GAS_API_URL: 'https://script.google.com/macros/s/AKfycbx9ErT3lWYzjDt7TgWhmD5BNQF1k7-ss8mbeYmsR3lmm1Dj8Ql-eW9gdIgcU_Pr5U7UHA/exec'
-};
+/* Konfigurasi frontend WargaHuma.
+   Isi GAS_API_URL dengan URL Aplikasi Web Google Apps Script (berakhiran /exec).
+   Hanya alamat ini yang boleh ada di frontend — token & rahasia lain tersimpan di Script Properties server. */
+window.CONFIG = { GAS_API_URL: 'https://script.google.com/macros/s/AKfycbzAe0LMPIxK6M6I6qIDfo6VLKQogHNANlon0g63T9ZdzRhxJNnzB1nN3jA2_enzCBC38w/exec', VERSI: '1.0.0' };
